@@ -1,0 +1,65 @@
+altgraph==0.17.5
+attrs @ file:///C:/Users/task_177495968407825/croot/attrs_1774959753283/work
+blinker==1.9.0
+Bottleneck @ file:///C:/miniconda3/conda-bld/bottleneck_1761938096667/work
+brotli==1.2.0
+brotlicffi @ file:///C:/miniconda3/conda-bld/brotlicffi_1764961372591/work
+certifi @ file:///C:/Users/task_177937038000344/croot/certifi_1779370454774/work/certifi
+cffi @ file:///C:/miniconda3/conda-bld/cffi_1761832794697/work
+charset-normalizer==3.4.7
+contourpy==1.3.2
+cryptography==49.0.0
+cycler==0.12.1
+et_xmlfile==2.0.0
+exceptiongroup @ file:///C:/Users/task_178047840994980/croot/exceptiongroup_1780478501129/work
+fonttools==4.62.1
+h11 @ file:///C:/miniconda3/conda-bld/h11_1761931282349/work
+h2==4.3.0
+hpack==4.1.0
+hyperframe==6.1.0
+idna @ file:///C:/Users/task_178056140106162/croot/idna_1780561468696/work
+kaitaistruct==0.11
+kiwisolver==1.5.0
+matplotlib==3.10.8
+mkl-service==2.5.2
+mkl_fft @ file:///C:/miniconda3/conda-bld/mkl_fft_1761592981169/work
+mkl_random @ file:///C:/miniconda3/conda-bld/mkl_random_1761593075610/work
+numexpr @ file:///C:/miniconda3/conda-bld/numexpr_1762165723970/work
+numpy @ file:///C:/miniconda3/conda-bld/numpy_and_numpy_base_1761579405538/work/dist/numpy-2.2.5-cp310-cp310-win_amd64.whl#sha256=074bffd27eaf24d54337a4bac76b167c7d794ddb6a813f6fa3fb37c91af766a8
+openpyxl==3.1.5
+outcome @ file:///C:/b/abs_774iyc6vgh/croot/outcome_1741014061865/work
+packaging==26.0
+pandas @ file:///C:/miniconda3/conda-bld/pandas_1762332399653/work/dist/pandas-2.3.3-cp310-cp310-win_amd64.whl#sha256=25368e0adc93a7db0f3983502b4e57344f71af8f45ca3849f7c3833738f306aa
+pathlib==1.0.1
+pefile==2024.8.26
+pillow==12.1.1
+pyasn1==0.6.3
+pycparser @ file:///C:/Users/task_177495971250430/croot/pycparser_1774959822609/work
+pydivert==3.1.3
+pyinstaller==6.21.0
+pyinstaller-hooks-contrib==2026.6
+pyOpenSSL==26.3.0
+pyparsing==3.3.2
+PySocks @ file:///C:/miniconda3/conda-bld/pysocks_1761753030270/work
+python-dateutil @ file:///C:/b/abs_3au_koqnbs/croot/python-dateutil_1716495777160/work
+python-dotenv==1.2.2
+pytz @ file:///C:/b/abs_f8wdzeix0n/croot/pytz_1752135878094/work
+pywin32-ctypes==0.2.3
+requests==2.34.2
+seaborn==0.13.2
+selenium==4.44.0
+selenium-wire==5.1.0
+six @ file:///C:/b/abs_149wuyuo1o/croot/six_1744271521515/work
+sniffio @ file:///C:/miniconda3/conda-bld/sniffio_1764329212488/work
+sortedcontainers @ file:///tmp/build/80754af9/sortedcontainers_1623949099177/work
+trio @ file:///C:/miniconda3/conda-bld/trio_1762422088799/work
+trio-websocket @ file:///C:/Users/task_176709326622526/croot/trio-websocket_1767093392657/work
+typing_extensions @ file:///C:/b/abs_ecq8gc0vbm/croot/typing_extensions_1756281142218/work
+tzdata @ file:///croot/python-tzdata_1746123641790/work
+urllib3 @ file:///C:/Users/task_177853593812673/croot/urllib3_1778536217005/work
+webdriver-manager==4.1.2
+websocket-client @ file:///C:/b/abs_5dmnxxoci9/croot/websocket-client_1715878351319/work
+win_inet_pton @ file:///C:/miniconda3/conda-bld/win_inet_pton_1761746276406/work
+wsproto @ file:///C:/miniconda3/conda-bld/wsproto_1763718670012/work
+z3-solver==4.15.4.0
+zstandard==0.25.0
